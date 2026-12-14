@@ -1,0 +1,100 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>ApexKart • Race calendar</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090c12;color:#f2f5fc;font:14px Arial,sans-serif;color-scheme:dark}main,header>div{width:min(93%,1350px);margin:auto}header{border-bottom:1px solid #222936;background:#0e121a}header>div,.row,footer{display:flex;align-items:center;gap:10px}header>div{height:74px}.logo{font:bold italic 24px Arial;letter-spacing:-1px;margin-right:auto}.logo b,em{color:#428aff}.logo i{display:inline-block;transform:skew(-25deg);background:#2879ff;width:11px;height:21px;box-shadow:-14px 0 #2879ff,-24px 0 #174893;margin:0 11px 0 29px}button,input,select{font:inherit;color:inherit;border:1px solid #303847;background:#171d28;border-radius:8px;padding:10px 14px}button,select{cursor:pointer}button:hover{filter:brightness(1.28)}.primary{background:#216dfa;border-color:#3582ff;font-weight:bold}.spread{justify-content:space-between}h1{font-size:clamp(26px,3vw,38px);letter-spacing:-1.4px;margin:0}.title{margin:34px 0 25px}section,aside,dialog{border:1px solid #27303d;background:#111620;border-radius:16px;overflow:hidden}article{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:22px;align-items:start}h2{font-size:22px;margin:0;letter-spacing:-.6px}.bar{padding:21px}.bar button{padding:7px 11px}.arrow{font-size:20px;line-height:17px}#grid{display:grid;grid-template-columns:repeat(7,1fr);background:#252d3a;gap:1px}.weekday,small,label{font-size:11px;font-weight:bold;text-transform:uppercase;letter-spacing:1px;color:#96a3ba}.weekday{text-align:center;background:#151b26;padding:13px 0}.day{border:none;border-radius:0;background:#111620;text-align:left;display:flex;flex-direction:column;gap:7px;min-width:0;min-height:clamp(95px,8vw,129px);padding:9px 6px;font-weight:bold}.day span{padding:4px 6px}.outside{background:#0d1119;color:#535d70}.chosen{outline:2px solid #367fff;outline-offset:-2px;background:#142440}.today{color:#fff;background:#246aff;border-radius:5px}.event{width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;background:#172e55;color:#80b3ff;border-left:3px solid #3786ff;border-radius:4px;padding:7px 5px}.event div{font-weight:400;margin-top:5px;color:#c3d4ef;overflow:hidden;text-overflow:ellipsis}.done{background:#103433;border-color:#32cfab;color:#58dfba}footer{padding:18px;color:#abb6ca;font-size:12px;gap:8px;flex-wrap:wrap}.dot{background:#398aff;width:8px;height:8px;border-radius:50%}.green{background:#32cfab;margin-left:10px}.link{border:none;background:none;color:#95a6c0;font-size:12px;margin-left:auto;padding:4px}.hero{padding:22px;background:linear-gradient(110deg,#122349 25%,transparent),repeating-conic-gradient(#ffffff09 0 25%,transparent 0 50%) 0/36px 36px,linear-gradient(130deg,#10203b,#164ab0);overflow-wrap:anywhere}.hero h2{margin:22px 0 8px;font-size:26px}.hero small{color:#b6d4ff}.hero button{background:#0c1c3988;border-color:#ffffff33;padding:7px 11px}.body{padding:22px}.muted{color:#abb8ce}.stats{display:grid;grid-template-columns:1fr 1fr;margin:17px 0 24px}.stats div+div{border-left:1px solid #303949;padding-left:18px}strong{font-size:28px;display:block;margin-bottom:6px}h3{font-size:16px;margin:0 0 16px}.driver{padding:13px 9px;display:grid;grid-template-columns:36px 1fr auto;gap:6px;border-bottom:1px solid #262d39;overflow-wrap:anywhere}.me{background:#152e56;color:#75afff;border-radius:6px;font-weight:bold}.result{margin-top:23px;padding-top:19px;border-top:1px solid #303847}.result button{width:100%;margin-top:12px;color:#82b5ff;background:#162747;border-color:#285399}dialog{width:min(480px,95vw);padding:24px;overflow:auto}dialog::backdrop{background:#030711bf}form{display:grid;gap:16px}label{flex:1;min-width:0}input{width:100%;margin-top:6px;text-transform:none;letter-spacing:0;font:14px Arial;padding:10px}#delete{color:#ff9090}#notice{color:#ffb595}
+@media(max-width:940px){article{grid-template-columns:100%}.day{min-height:85px}.title{margin:22px 0}}@media(max-width:650px){.day{padding:5px 2px;min-height:65px}.event{font-size:10px;padding:5px 2px}.event div,.event i,header small{display:none}.bar{padding:14px 9px}.bar h2{font-size:17px}.row{gap:6px}select{max-width:115px;padding:8px}footer{padding:12px 8px;font-size:11px}.weekday{font-size:9px}.logo{font-size:20px}.title h1{font-size:23px}article{gap:14px}}
+#gate:not([hidden]){min-height:100dvh;display:grid;place-items:center;background:radial-gradient(ellipse at top,#122951,transparent 65%)}
+#gate section{width:min(390px,92vw);box-shadow:0 24px 90px #0006}
+#gate form{padding:28px}
+#gate h1{font-size:26px;letter-spacing:-.7px}
+#gate input{padding:13px;font-size:16px}
+#feedback{color:#ff9999}
+#feedback:empty{display:none}
+#panel select,#another{width:100%;max-width:100%;margin-bottom:14px}
+#another{color:#90baff;background:#132747;border-color:#29518d;margin-bottom:22px}
+</style>
+<div id=gate><section><div class="hero logo"><i></i>APEX<b>KART</b></div>
+<form id=login><h1>Unlock race calendar</h1>
+<label>Password<input id=password type=password required autofocus autocomplete=current-password></label>
+<div role=alert id=feedback></div><button class=primary>Unlock calendar →</button></form></section></div>
+<div id=calendar hidden>
+<header><div><div class=logo><i></i>APEX<b>KART</b></div><small id=season></small><button onclick="location.reload()">Lock</button><button class=primary onclick="edit()">＋ Add race</button></div></header>
+<main><div class="row spread title"><h1>Race calendar</h1><select aria-label="Filter by series" id=filter></select></div><div id=notice></div>
+<article><section><div class="row spread bar"><h2 id=month></h2><div class=row><button onclick="pick(today)">Today</button><button class=arrow aria-label="Previous month" onclick="shiftMonth(-1)">‹</button><button class=arrow aria-label="Next month" onclick="shiftMonth(1)">›</button></div></div><div id=grid></div><footer><i class=dot></i>Upcoming<i class="dot green"></i>Completed<button class=link id=clearDemo>Clear sample races</button></footer></section><aside id=panel></aside></article></main>
+<dialog id=modal><form id=editor><div class="row spread"><h2 id=heading></h2><button type=button onclick="modal.close()">✕</button></div>
+<div class=row><label>Race date<input required type=date name=date></label><label>Round<input required type=number min=1 name=round></label></div>
+<label>Race name (optional)<input name=heat placeholder="Heat 1, Heat 2, Final"></label><label>Series<input required pattern=".*\S.*" name=series></label><label>Location<input required pattern=".*\S.*" name=location></label>
+<b>Championship before race</b>
+<div class=row><label>Position<input type=number min=1 name=pos></label><label>My points<input type=number step=any name=pts></label><label>Leader pts<input type=number step=any name=leader></label></div>
+<div class=row><label>Driver ahead<input name=ahead></label><label>Points<input type=number step=any name=ap></label></div>
+<div class=row><label>Driver behind<input name=behind></label><label>Points<input type=number step=any name=bp></label></div>
+<label>Race result<input name=result placeholder="e.g. P3 or DNF"></label>
+<div class="row spread"><button id=delete type=button>Delete race</button><button class=primary>Save race</button></div></form></dialog></div>
+<script>
+const $=id=>document.getElementById(id),fmt=d=>[String(d.getFullYear()).padStart(4,'0'),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-'),today=fmt(new Date()),date=s=>new Date(s+'T12:00'),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),key='apexkart-v1'
+let selected=today,active,editing,races,filterBy=''
+try{races=JSON.parse(localStorage.getItem(key))}catch{}
+if(!races){
+let d=date(today),n=d.getDate()
+races=[-14,-7,0,7,14].filter(k=>{let t=date(today);t.setDate(n+k);return t.getMonth()==d.getMonth()}).map((k,i)=>{let t=date(today);t.setDate(n+k);return {id:i+1,sample:true,date:fmt(t),round:String(i+3),series:k%14?'Club Cup':'Rotax Max',location:['Whilton Mill','Clay Pigeon','Buckmore Park','Rye House','Shenington'][2+k/7],pos:'4',pts:'148',leader:'172',ahead:'Alex Morgan',ap:'155',behind:'Jamie Ellis',bp:'139',result:k<0?k===-7?'P2':'P5':''}})
+}
+function save(){try{localStorage.setItem(key,JSON.stringify(races))}catch{$('notice').textContent='Storage unavailable. Changes will only last until reload.'}}
+function visible(){return races.filter(r=>!filterBy||r.series===filterBy)}
+function pick(s,id){selected=s;active=id;render()}
+function shiftMonth(k){let d=date(selected);d.setDate(1);d.setMonth(d.getMonth()+k);let m=fmt(d).slice(0,7);pick(visible().map(r=>r.date).sort().find(s=>s.startsWith(m))||fmt(d))}
+$('filter').onchange=e=>{filterBy=e.target.value;let r=visible().find(r=>r.date.startsWith(selected.slice(0,7)))||visible()[0];pick(r?.date||selected)}
+function render(){
+let d=date(selected),m=d.getMonth(),y=d.getFullYear()
+$('season').textContent=y+' season'
+$('filter').replaceChildren(new Option('All series',''),...[...new Set(races.map(r=>r.series))].map(s=>new Option(s,s)))
+$('filter').value=filterBy
+$('clearDemo').hidden=!races.some(r=>r.sample)
+$('month').textContent=d.toLocaleString('en',{month:'long',year:'numeric'})
+d.setDate(1);let offset=(d.getDay()+6)%7,count=Math.ceil((offset+new Date(y,m+1,0).getDate())/7)*7;d.setDate(1-offset)
+$('grid').innerHTML='Mon Tue Wed Thu Fri Sat Sun'.split(' ').map(w=>'<div class=weekday>'+w+'</div>').join('')
+for(let i=0;i<count;i++,d.setDate(d.getDate()+1)){
+let s=fmt(d),b=document.createElement('button')
+b.className='day '+(d.getMonth()!=m?'outside ':'')+(s===selected?'chosen':'')
+b.setAttribute('aria-label',s)
+b.innerHTML='<span class="'+(today===s?'today':'')+'">'+d.getDate()+'</span>'+visible().filter(r=>r.date===s).map(r=>'<div data-id="'+r.id+'" class="event '+(r.result?'done':'')+'">R'+r.round+'<i style="font-style:normal"> · '+esc(r.series)+'</i><div>'+esc([r.heat,r.result].filter(Boolean).join(' · ')||r.location)+'</div></div>').join('')
+b.onclick=e=>{pick(s,Number(e.target.closest('[data-id]')?.dataset.id));if(innerWidth<=940)$('panel').scrollIntoView({behavior:'smooth',block:'nearest'})}
+$('grid').append(b)}
+let list=visible().filter(r=>r.date===selected),r=list.find(a=>a.id===active)||list[0];active=r?.id
+let html='<div class=hero><div class="row spread"><small>'+date(selected).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'})+'</small>'+(r?'<button onclick="edit(active)">✎ Edit</button>':'')+'</div>'
+if(!r){$('panel').innerHTML=html+'<h2>No race scheduled</h2></div><div class=body><button class=primary onclick="edit()">＋ Add race</button></div>';return}
+let p=Number(r.pos),gap=r.pts!==''&&r.leader!==''?Number((r.leader-r.pts).toFixed(3)):p===1?0:'—'
+function driver(pos,name,pts,me=false){return '<div class="driver '+(me?'me':'')+'"><b>'+(pos?'P'+pos:'—')+'</b><span>'+esc(name||'—')+'</span><span>'+(pts||'—')+' pts</span></div>'}
+$('panel').innerHTML=html+'<h2>'+esc(r.heat||r.series)+'</h2>'+(r.heat?esc(r.series)+' · ':'')+'Round '+r.round+' &nbsp;·&nbsp; '+esc(r.location)+'</div><div class=body>'+(list.length>1?'<select aria-label="Race on this date" onchange="pick(selected,+this.value)">'+list.map((a,i)=>'<option value="'+a.id+'" '+(a===r?'selected':'')+'>'+(i+1)+' / '+list.length+' · '+esc(a.heat||a.series)+' R'+a.round+'</option>').join('')+'</select>':'')+'<button id=another onclick="anotherRace()">＋ Add another race on this day</button><small>Pre-race championship</small><div class=stats><div><strong><em>'+(p?'P'+p:'—')+'</em></strong><span class=muted>My position</span></div><div><strong>'+gap+' <small>pts</small></strong><span class=muted>Gap to first</span></div></div><h3>Drivers around me</h3>'+(p===1?'':driver(p?p-1:0,r.ahead,r.ap))+driver(p,'You',r.pts,true)+driver(p?p+1:0,r.behind,r.bp)+'<div class=result><div class="row spread"><b>Race result</b><em>'+esc(r.result||'Pending')+'</em></div><button onclick="edit(active,true)">'+(r.result?'Edit':'＋ Add')+' result</button></div></div>'
+}
+function anotherRace(){
+ const current=races.find(r=>r.id===active)
+ edit()
+ $('heading').textContent='Add another race'
+ const fields=$('editor').elements
+ for(const key of ['series','round','location']) fields.namedItem(key).value=current[key]
+ fields.heat.focus()
+}
+function edit(id,result=false){editing=id;let r=races.find(a=>a.id===id)||{date:selected,series:filterBy};$('heading').textContent=id?'Edit race':'Add race';$('delete').hidden=!id;for(let el of $('editor').querySelectorAll('input'))el.value=r[el.name]??'';$('modal').showModal();if(result)$('editor').elements.result.focus()}
+$('editor').onsubmit=e=>{e.preventDefault();let r=Object.fromEntries(new FormData(e.target));for(let k in r)r[k]=r[k].trim();if(r.pts&&r.leader&&+r.pts>+r.leader)return alert('Leader points must be at least your points.');r.id=editing||Date.now();if(editing) races=races.map(a=>a.id===editing?r:a);else races.push(r);filterBy='';save();$('modal').close();pick(r.date,r.id)}
+$('delete').onclick=()=>{if(confirm('Delete this race?')){races=races.filter(r=>r.id!==editing);filterBy='';save();$('modal').close();render()}}
+$('clearDemo').onclick=()=>{if(confirm('Remove all unedited sample races?')){races=races.filter(r=>!r.sample);filterBy='';save();render()}}
+$('login').onsubmit=async e=>{
+ e.preventDefault()
+ const input=$('password')
+ try{
+ const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(input.value))
+ const hash=Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('')
+ if(hash!=='61de8eaa5665243ca36a0c9552e369aa5f8fd85161c933932d61838e94d77304'){
+ $('feedback').textContent='Incorrect password. Try again.'
+ input.select()
+ return
+ }
+ }catch{
+ $('feedback').textContent='Open the downloaded file in your browser or use HTTPS.'
+ return
+ }
+ input.value=''
+ render()
+ $('gate').hidden=true
+ $('calendar').hidden=false
+}
+</script></html>
